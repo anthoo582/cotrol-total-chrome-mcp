@@ -1,0 +1,14 @@
+chrome-devtools-mcp 1.14.0 (copia de la caché de npx, con sus dependencias)
+
+Lo único que se cambió es la entrada del MCP en ~/.claude.json: se agregó
+--autoConnect, que conecta el MCP al Chrome que ya tenés abierto (con tus sesiones)
+en vez de abrir un perfil propio. El paquete en sí no se modificó.
+
+Para usarlo:
+1. En Chrome, abrí chrome://inspect/#remote-debugging y activá la depuración remota.
+2. Pegá config_claude_json.json (la entrada "chrome-devtools") dentro de "mcpServers"
+   de ~/.claude.json, o corré: claude mcp add chrome-devtools -- cmd /c npx -y chrome-devtools-mcp@latest --autoConnect
+3. Reconectá con /mcp.
+
+La carpeta chrome-devtools-mcp sirve para correrlo sin internet:
+node chrome-devtools-mcp\node_modules\chrome-devtools-mcp\build\src\index.js --autoConnect
