@@ -1,0 +1,33 @@
+{
+  "cola": [
+    {
+      "id": "post-001",
+      "plataforma": "x",
+      "cuenta": "@mi_cuenta",
+      "tipo": "texto",
+      "media": [],
+      "texto": "Primer post de la cola.",
+      "hashtags": ["#lanzamiento"],
+      "visibilidad": "publico",
+      "estado": "pendiente-aprobacion"
+    },
+    {
+      "id": "post-002",
+      "plataforma": "instagram",
+      "cuenta": "@mi_cuenta",
+      "tipo": "post",
+      "media": [
+        { "ruta": "C:\\Users\\aelopez\\Desktop\\contenido\\foto-01.jpg", "tipo": "imagen" }
+      ],
+      "texto": "Segundo post de la cola.",
+      "hashtags": ["#marca", "#novedad"],
+      "visibilidad": "publico",
+      "estado": "pendiente-aprobacion"
+    }
+  ],
+  "reglas": {
+    "requiere_aprobacion": true,
+    "publicar_una_por_vez": true,
+    "minutos_entre_publicaciones": 5
+  }
+}

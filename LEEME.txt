@@ -10,5 +10,27 @@ Para usarlo:
    de ~/.claude.json, o corré: claude mcp add chrome-devtools -- cmd /c npx -y chrome-devtools-mcp@latest --autoConnect
 3. Reconectá con /mcp.
 
-La carpeta chrome-devtools-mcp sirve para correrlo sin internet:
-node chrome-devtools-mcp\node_modules\chrome-devtools-mcp\build\src\index.js --autoConnect
+La carpeta chrome-devtools-mcp sirve para correrlo sin internet.
+Arranque offline del servidor MCP (ruta correcta):
+  node chrome-devtools-mcp\node_modules\chrome-devtools-mcp\out\Default\gen\src\bin\chrome-devtools-mcp.js --autoConnect
+
+CLI offline (para scripts):
+  node chrome-devtools-mcp\node_modules\chrome-devtools-mcp\out\Default\gen\src\bin\chrome-devtools.js <comando> [args]
+
+------------------------------------------------------------------------
+AUTOMA: publicar en redes y testear webs
+------------------------------------------------------------------------
+La carpeta "automa" agrega una capa de automatización encima de este MCP:
+- skills/control-chrome    -> control total de Chrome (pestañas, clic, teclado, archivos, capturas)
+- skills/publicador-redes  -> publicar en IG, FB, X, TikTok, LinkedIn, YouTube, etc.
+- skills/testing-web       -> QA: formularios, consola, red, responsive, performance
+- plantillas/              -> brief y cola de publicaciones, reporte de test
+- scripts/                 -> iniciar Chrome depurable, smoke test, instalar skills
+
+Ver automa\README.md para el paso a paso.
+
+Resumen rápido:
+1. Conectar: --autoConnect (Chrome visible) o .\automa\scripts\iniciar-chrome.ps1 -Modo aislado
+2. Instalar skills: .\automa\scripts\instalar-skills.ps1
+3. Publicar / testear pidiéndoselo al agente, o smoke test:
+   .\automa\scripts\test-web.ps1 -Url "https://mi-sitio.com"

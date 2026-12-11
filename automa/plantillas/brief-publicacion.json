@@ -1,0 +1,18 @@
+{
+  "plataforma": "instagram",
+  "cuenta": "@mi_cuenta",
+  "tipo": "post",
+  "media": [
+    {
+      "ruta": "C:\\Users\\aelopez\\Desktop\\contenido\\foto-01.jpg",
+      "tipo": "imagen",
+      "descripcion": "Playa al atardecer, formato 4:5"
+    }
+  ],
+  "texto": "Texto base del post. Acá va el gancho y el cuerpo.",
+  "hashtags": ["#ejemplo", "#contenido", "#marca"],
+  "ubicacion": "",
+  "visibilidad": "publico",
+  "publicar_ahora": false,
+  "notas": "Publicar solo después de que el usuario apruebe el resumen."
+}
